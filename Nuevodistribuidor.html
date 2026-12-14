@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Actividad independiente | Jennifer Andrés</title>
+<meta name="description" content="Trabaja desde casa a tu ritmo como distribuidora independiente, con acompañamiento paso a paso. Pide información sin compromiso.">
+<style>
+  :root{--verde:#14532d;--verde2:#16a34a;--fondo:#f7f5ef;--tarjeta:#fff;--texto:#1c2420;--suave:#52645a;--radio:18px;--sombra:0 10px 30px rgba(20,83,45,.13)}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--fondo);color:var(--texto);line-height:1.55;padding-bottom:84px}
+  main{max-width:640px;margin:0 auto;padding:0 16px}
+  .hero{text-align:center;padding:34px 8px 8px}
+  .foto{width:104px;height:104px;border-radius:50%;object-fit:cover;border:4px solid #fff;box-shadow:var(--sombra)}
+  .distintivo{display:inline-block;margin-top:12px;background:#e3f0e6;color:var(--verde);font-weight:700;font-size:.82rem;padding:5px 12px;border-radius:999px}
+  h1{font-size:1.9rem;line-height:1.2;margin-top:14px}
+  .sub{color:var(--suave);margin-top:10px;font-size:1.05rem}
+  .cta{display:block;background:var(--verde);color:#fff;text-decoration:none;font-weight:700;font-size:1.08rem;padding:17px;border-radius:var(--radio);margin-top:22px;box-shadow:var(--sombra)}
+  .cta small{display:block;font-weight:400;font-size:.88rem;opacity:.9;margin-top:3px}
+  .cta.secundario{background:var(--tarjeta);color:var(--verde);border:2px solid var(--verde2)}
+  section{margin-top:34px}
+  h2{font-size:1.4rem;margin-bottom:14px}
+  .tarjeta{background:var(--tarjeta);border-radius:var(--radio);box-shadow:var(--sombra);padding:20px;margin-bottom:12px}
+  ul{list-style:none}
+  li{padding:6px 0 6px 30px;position:relative}
+  li::before{content:"✓";position:absolute;left:4px;color:var(--verde2);font-weight:800}
+  .pasos{counter-reset:paso}
+  .paso{display:flex;gap:14px;background:var(--tarjeta);border-radius:var(--radio);box-shadow:var(--sombra);padding:18px;margin-bottom:12px}
+  .paso .num{counter-increment:paso;flex:0 0 38px;height:38px;border-radius:50%;background:var(--verde);color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center}
+  .paso .num::before{content:counter(paso)}
+  .estrellas{color:#e8a812;letter-spacing:2px}
+  .testimonio p{margin:8px 0}
+  .testimonio .quien{color:var(--suave);font-size:.9rem}
+  details{background:var(--tarjeta);border-radius:14px;box-shadow:var(--sombra);padding:16px 18px;margin-bottom:10px}
+  summary{font-weight:700;cursor:pointer}
+  details p{margin-top:10px;color:var(--suave)}
+  form label{display:block;font-weight:600;margin:16px 0 6px}
+  form input[type=text],form input[type=tel],form input[type=email]{width:100%;padding:15px;border:2px solid #cfdcd2;border-radius:14px;font-size:1rem;background:#fff;color:var(--texto)}
+  form input:focus{outline:none;border-color:var(--verde2)}
+  .consent{display:flex;gap:10px;align-items:flex-start;margin-top:16px;font-size:.92rem;color:var(--suave)}
+  .consent input{margin-top:4px;width:20px;height:20px;flex:0 0 auto}
+  button.enviar{width:100%;border:0;cursor:pointer;background:var(--verde);color:#fff;font-weight:700;font-size:1.08rem;padding:17px;border-radius:var(--radio);margin-top:20px}
+  .micro{color:var(--suave);font-size:.88rem;text-align:center;margin-top:12px}
+  .productos{text-align:center;color:var(--suave)}
+  .productos a{color:var(--verde);font-weight:700}
+  footer{margin-top:38px;text-align:center;color:var(--suave);font-size:.82rem;line-height:1.7}
+  footer a{color:var(--verde)}
+  .barra{position:fixed;left:0;right:0;bottom:0;background:rgba(255,255,255,.96);padding:10px 16px calc(10px + env(safe-area-inset-bottom));box-shadow:0 -6px 24px rgba(20,83,45,.16)}
+  .barra a{display:block;max-width:608px;margin:0 auto;background:var(--verde);color:#fff;text-align:center;text-decoration:none;font-weight:700;padding:15px;border-radius:14px}
+  @media (prefers-color-scheme:dark){
+    :root{--fondo:#101613;--tarjeta:#1b221e;--texto:#eef3ef;--suave:#a7b5ab}
+    form input[type=text],form input[type=tel],form input[type=email]{background:#141a16;border-color:#33413a}
+    .barra{background:rgba(20,26,22,.96)}
+  }
+</style>
+</head>
+<body>
+<main>
+  <div class="hero">
+    <img class="foto" src="Screenshot_2026-01-30-11-48-52-023.jpg" alt="Jennifer Andrés">
+    <div><span class="distintivo">Distribuidora Independiente Herbalife</span></div>
+    <h1>¿Te gustaría trabajar desde casa a tu ritmo?</h1>
+    <p class="sub">Soy Jennifer. Busco personas que quieran empezar conmigo, sin experiencia previa y con acompañamiento paso a paso desde el primer día.</p>
+    <a class="cta" href="#formulario">Quiero información sin compromiso
+      <small>Te lo explico yo personalmente, sin presión</small></a>
+    <a class="cta secundario" href="https://wa.me/34661135669?text=Hola%20Jennifer%2C%20quiero%20informaci%C3%B3n%20sobre%20la%20actividad%20independiente">💬 Preguntarme por WhatsApp</a>
+  </div>
+
+  <section>
+    <h2>Así se empieza, en 3 pasos</h2>
+    <div class="pasos">
+      <div class="paso"><div class="num"></div><div><strong>Me pides información</strong><br>Por el formulario o por WhatsApp. Te explico cómo funciona, qué cuesta empezar y qué dedicación real hace falta, antes de que decidas nada.</div></div>
+      <div class="paso"><div class="num"></div><div><strong>Decides con todo claro</strong><br>Sin compromiso y sin prisa. Si no encaja contigo, no pasa nada.</div></div>
+      <div class="paso"><div class="num"></div><div><strong>Empiezas acompañada</strong><br>Formación continua gratuita y mi apoyo personal para tus primeros clientes y tu equipo.</div></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Qué incluye empezar conmigo</h2>
+    <div class="tarjeta"><ul>
+      <li>Acompañamiento personalizado desde cero</li>
+      <li>Formación continua gratuita</li>
+      <li>Horario flexible, desde casa y a tu ritmo</li>
+      <li>Ingresos según tu dedicación y tus ventas, sin promesas</li>
+      <li>Puedes empezar como clienta y dar el paso después</li>
+    </ul></div>
+  </section>
+
+  <section>
+    <h2>Lo que dicen de mí</h2>
+    <div class="tarjeta testimonio">
+      <div class="estrellas" aria-label="5 de 5">★★★★★</div>
+      <p>“Empecé como clienta y vi la oportunidad. Jennifer me enseñó todo desde cero. Hoy tengo mi propia clientela.”</p>
+      <p class="quien">Patricia R. · Distribuidora de mi equipo · Barcelona</p>
+    </div>
+    <div class="tarjeta testimonio">
+      <div class="estrellas" aria-label="5 de 5">★★★★★</div>
+      <p>“Los productos llegaron en 24h y Jennifer me asesoró perfectamente sobre qué necesitaba. Sin presión, solo soluciones.”</p>
+      <p class="quien">Laura M. · Clienta · Madrid</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Preguntas frecuentes</h2>
+    <details><summary>¿Necesito experiencia o saber vender?</summary>
+      <p>No. La mayoría empieza desde cero. Tienes formación gratuita y mi acompañamiento para aprender paso a paso.</p></details>
+    <details><summary>¿Cuánto cuesta empezar?</summary>
+      <p>Te lo explico con números claros antes de que decidas, sin letra pequeña. Pídeme información y lo vemos juntas, sin compromiso.</p></details>
+    <details><summary>¿Puedo empezar como clienta y luego ser distribuidora?</summary>
+      <p>Sí, de hecho es una forma muy habitual de empezar: pruebas los productos y, si te encajan, hablamos de la oportunidad.</p></details>
+    <details><summary>¿Es una estafa o una pirámide?</summary>
+      <p>No. Herbalife es una empresa legal que cotiza en bolsa desde 1986. Se gana vendiendo productos a clientes y por las comisiones del equipo que construyas, no por reclutar. Los ingresos no están garantizados: dependen de tu dedicación y tus ventas.</p></details>
+    <details><summary>¿Qué pasa cuando envío el formulario?</summary>
+      <p>Te escribo yo personalmente por WhatsApp en menos de 24 horas para resolver tus dudas. Sin spam y sin compromiso.</p></details>
+  </section>
+
+  <section id="formulario">
+    <h2>Pide información sin compromiso</h2>
+    <div class="tarjeta">
+      <form id="form-lead">
+        <label for="nombre">Tu nombre</label>
+        <input type="text" id="nombre" name="nombre" autocomplete="name" required placeholder="Ej.: María García">
+        <label for="whatsapp">Tu WhatsApp</label>
+        <input type="tel" id="whatsapp" name="whatsapp" autocomplete="tel" required placeholder="Ej.: 612 345 678">
+        <label for="email">Tu email (opcional)</label>
+        <input type="email" id="email" name="email" autocomplete="email" placeholder="Ej.: maria@correo.com">
+        <label class="consent">
+          <input type="checkbox" id="consent" required>
+          <span>Acepto que Jennifer me contacte por WhatsApp o email para darme la información que pido. Sin spam y puedo pedir que borre mis datos cuando quiera.</span>
+        </label>
+        <button class="enviar" type="submit">Quiero que me lo cuentes</button>
+        <p class="micro">🔒 Sin spam · Respuesta en 24h · 100% confidencial</p>
+      </form>
+    </div>
+    <p class="productos">¿Solo buscas productos? <a href="https://jenniferdiana.herbalife.com/es-es/u">Ir a la tienda oficial</a> · Envío a domicilio en 24-48h</p>
+  </section>
+
+  <footer>
+    <p>Jennifer Andrés · Distribuidora Independiente Herbalife</p>
+    <p><a href="https://wa.me/34661135669">WhatsApp</a> · <a href="mailto:jenniferdiana@gmail.com">Email</a> · <a href="https://jenniferdiana.herbalife.com/es-es/u">Tienda oficial</a></p>
+    <p>Actividad independiente. Los ingresos no están garantizados y dependen de la dedicación y las ventas de cada persona. Los productos no están destinados a diagnosticar, tratar, curar ni prevenir ninguna enfermedad. Los resultados individuales pueden variar.</p>
+    <p>© <span id="anio"></span> · Jennifer Andrés</p>
+  </footer>
+</main>
+
+<div class="barra"><a href="#formulario">Quiero información sin compromiso</a></div>
+
+<script>
+/* Analítica (opcional): pon aquí el mismo código de GoatCounter
+   que pongas en index.html, ej.: "jenniferbienestar".
+   Verás visitas a esta página y clics en WhatsApp y tienda.
+   Si lo dejas vacío, la página funciona igual, sin analítica. */
+const ANALITICA_GOATCOUNTER = "jenniferbienestar";
+document.querySelectorAll("a").forEach(function(a){
+  const texto = a.textContent.trim().replace(/\s+/g, " ");
+  a.dataset.goatcounterClick = "distribuidora-" + texto
+    .toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "")
+    .replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 60);
+  a.dataset.goatcounterTitle = texto.slice(0, 80);
+});
+if (ANALITICA_GOATCOUNTER) {
+  const s = document.createElement("script");
+  s.async = true;
+  s.src = "https://gc.zgo.at/count.js";
+  s.dataset.goatcounter =
+    "https://" + ANALITICA_GOATCOUNTER + ".goatcounter.com/count";
+  document.body.appendChild(s);
+}
+document.getElementById("anio").textContent = new Date().getFullYear();
+/* El formulario abre WhatsApp con los datos ya escritos:
+   así el lead llega directo a Jennifer sin servidor intermedio. */
+document.getElementById("form-lead").addEventListener("submit", function(e){
+  e.preventDefault();
+  /* Cuenta solo que el formulario se envió, sin ningún dato personal. */
+  if (window.goatcounter && window.goatcounter.count) {
+    window.goatcounter.count({
+      path: "distribuidora-formulario-enviado",
+      title: "Formulario de distribuidora enviado",
+      event: true
+    });
+  }
+  var nombre = document.getElementById("nombre").value.trim();
+  var whatsapp = document.getElementById("whatsapp").value.trim();
+  var email = document.getElementById("email").value.trim();
+  var texto = "Hola Jennifer, soy " + nombre + ". Quiero información sobre la actividad independiente sin compromiso." +
+    "\nMi WhatsApp: " + whatsapp + (email ? "\nMi email: " + email : "");
+  window.open("https://wa.me/34661135669?text=" + encodeURIComponent(texto), "_blank");
+});
+</script>
+</body>
+</html>
