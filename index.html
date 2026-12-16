@@ -23,7 +23,7 @@
   }
   main{width:100%;max-width:430px;text-align:center}
   .foto{
-    width:112px;height:112px;border-radius:50%;object-fit:cover;
+    width:112px;height:112px;aspect-ratio:1/1;flex:none;border-radius:50%;object-fit:cover;
     border:4px solid #fff;box-shadow:var(--sombra);background:#dfe9e1;
   }
   h1{font-size:1.55rem;margin-top:14px;letter-spacing:.2px}
@@ -45,10 +45,22 @@
   a.boton .flecha{color:var(--suave);font-weight:400}
   a.boton.destacado{background:var(--verde);color:#fff}
   a.boton.destacado .flecha{color:#cde7d4}
+  a.boton.principal{min-height:92px;padding:22px;font-size:1.18rem;border-color:var(--dorado);background:linear-gradient(135deg,#14532d,#1b6b3a);box-shadow:0 16px 34px rgba(20,83,45,.35)}
+  a.boton.principal .icono{font-size:1.7rem}
+  a.boton.compra{background:linear-gradient(135deg,#f2fbf4,#dff2e3);color:#123524;border-color:var(--verde-claro);min-height:80px;font-size:1.1rem;box-shadow:0 12px 28px rgba(22,163,74,.22)}
+  a.boton.compra .icono{font-size:1.55rem}
+  .fila{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  a.boton.mini{flex-direction:column;align-items:flex-start;gap:6px;padding:14px;min-height:96px;font-size:.95rem}
+  a.boton.mini .flecha{display:none}
+  a.boton.mini small{font-size:.78rem}
+  a.boton.app{min-height:64px;padding:16px 18px;font-size:1rem}
   a.boton small{display:block;font-weight:400;font-size:.85rem;opacity:.85;margin-top:2px}
   footer{margin-top:26px;color:var(--suave);font-size:.8rem;line-height:1.6}
   @media (prefers-color-scheme:dark){
-    :root{--fondo:#101613;--tarjeta:#1b221e;--texto:#eef3ef;--suave:#a7b5ab}
+    :root{--fondo:#101613;--tarjeta:#1b221e;--texto:#eef3ef;--suave:#b8c6bc}
+    .rol{color:#7fd79b}
+    a.boton.compra{color:#123524}
+    a.boton.compra small{color:#33523f;opacity:1}
     body{background:linear-gradient(180deg,#12241a 0%,var(--fondo) 45%)}
   }
 </style>
@@ -91,21 +103,21 @@ const CONFIG = {
   etiquetas: "Bienestar · Asesoramiento · Oportunidad",
   foto: "Screenshot_2026-01-30-11-48-52-023.jpg",
   enlaces: [
-    { icono:"💼", titulo:"Información sobre actividad independiente",
-      subtitulo:"Trabaja desde casa a tu ritmo, con acompañamiento",
-      url:"Nuevodistribuidor.html", destacado:true },
-    { icono:"💬", titulo:"Hablar conmigo por WhatsApp",
-      subtitulo:"Te respondo personalmente, sin compromiso",
-      url:"https://wa.me/34661135669?text=Hola%20Jennifer%2C%20quiero%20informaci%C3%B3n" },
-    { icono:"🛒", titulo:"Comprar productos oficiales",
+    { icono:"💼", titulo:"Hazte distribuidora",
+      subtitulo:"Trabaja desde casa a tu ritmo, con acompañamiento. Sin compromiso",
+      url:"Nuevodistribuidor.html", destacado:true, nivel:"principal", analitica:"Información sobre actividad independiente" },
+    { icono:"🛒", titulo:"Compra nuestros productos",
       subtitulo:"Tienda oficial a través de Jennifer",
-      url:"https://jenniferdiana.herbalife.com/es-es/u" },
+      url:"https://jenniferdiana.herbalife.com/es-es/u", nivel:"compra", analitica:"Comprar productos oficiales" },
+    { icono:"💬", titulo:"WhatsApp",
+      subtitulo:"Te respondo personalmente",
+      url:"https://wa.me/34661135669?text=Hola%20Jennifer%2C%20quiero%20informaci%C3%B3n", nivel:"mini", analitica:"Hablar conmigo por WhatsApp" },
+    { icono:"📩", titulo:"Email",
+      subtitulo:"infojenniferandres@gmail.com",
+      url:"mailto:infojenniferandres@gmail.com", nivel:"mini", analitica:"Contactar por email" },
     { icono:"🤖", titulo:"App inteligente de nutrición",
       subtitulo:"Control de peso y hábitos día a día",
-      url:"https://jennifer-wellness-flow.base44.app/" },
-    { icono:"📩", titulo:"Contactar por email",
-      subtitulo:"infojenniferandres@gmail.com",
-      url:"mailto:infojenniferandres@gmail.com" }
+      url:"https://jennifer-wellness-flow.base44.app/", nivel:"app" }
   ]
 };
 /* ===================== fin de la configuración ===================== */
@@ -120,7 +132,7 @@ document.getElementById("anio").textContent = new Date().getFullYear();
 const nav = document.getElementById("enlaces");
 CONFIG.enlaces.forEach(function(enlace){
   const a = document.createElement("a");
-  a.className = "boton" + (enlace.destacado ? " destacado" : "");
+  a.className = "boton" + (enlace.destacado ? " destacado" : "") + (enlace.nivel ? " " + enlace.nivel : "");
   a.href = enlace.url;
   a.dataset.enlace = enlace.titulo;
   if (/^https?:/.test(enlace.url)) { a.target = "_blank"; a.rel = "noopener"; }
@@ -137,11 +149,21 @@ CONFIG.enlaces.forEach(function(enlace){
     texto.appendChild(small);
   }
   /* Nombre del clic para la analítica, ej.: clic-distribuidora */
-  a.dataset.goatcounterClick = "clic-" + enlace.titulo
+  a.dataset.goatcounterClick = "clic-" + (enlace.analitica || enlace.titulo)
     .toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "")
     .replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
-  a.dataset.goatcounterTitle = enlace.titulo;
-  nav.appendChild(a);
+  a.dataset.goatcounterTitle = enlace.analitica || enlace.titulo;
+  if (enlace.nivel === "mini") {
+    let fila = nav.querySelector(".fila:last-child");
+    if (!fila || fila.children.length >= 2) {
+      fila = document.createElement("div");
+      fila.className = "fila";
+      nav.appendChild(fila);
+    }
+    fila.appendChild(a);
+  } else {
+    nav.appendChild(a);
+  }
 });
 
 /* Carga la analítica solo si has puesto tu código en CONFIG. */
