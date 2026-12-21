@@ -6,16 +6,16 @@
 <title>Actividad independiente | Jennifer Andrés</title>
 <meta name="description" content="Trabaja desde casa a tu ritmo como distribuidora independiente, con acompañamiento paso a paso. Pide información sin compromiso.">
 <style>
-  :root{--verde:#357a2e;--verde2:#5cb85c;--verde-vivo:#6bbe45;--verde-texto:#14301a;--fondo:#f7f5ef;--tarjeta:#fff;--texto:#1c2420;--suave:#52645a;--radio:18px;--sombra:0 10px 30px rgba(63,155,53,.15)}
+  :root{--verde:#2e7d32;--verde2:#43a047;--verde-vivo:#388e3c;--verde-texto:#ffffff;--fondo:#f7f5ef;--tarjeta:#fff;--texto:#1c2420;--suave:#52645a;--radio:18px;--sombra:0 10px 30px rgba(46,125,50,.15)}
   *{box-sizing:border-box;margin:0;padding:0}
   body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--fondo);color:var(--texto);line-height:1.55;padding-bottom:84px}
   main{max-width:640px;margin:0 auto;padding:0 16px}
   .hero{text-align:center;padding:34px 8px 8px}
   .foto{width:104px;height:104px;border-radius:50%;object-fit:cover;border:4px solid #fff;box-shadow:var(--sombra)}
-  .distintivo{display:inline-block;margin-top:12px;background:#e6f4d7;color:#2e6b27;font-weight:700;font-size:.82rem;padding:5px 12px;border-radius:999px}
+  .distintivo{display:inline-block;margin-top:12px;background:#dcedc8;color:#2e7d32;font-weight:700;font-size:.82rem;padding:5px 12px;border-radius:999px}
   h1{font-size:1.9rem;line-height:1.2;margin-top:14px}
   .sub{color:var(--suave);margin-top:10px;font-size:1.05rem}
-  .cta{display:block;background:linear-gradient(135deg,#6bbe45,#8fd14f);color:var(--verde-texto);text-decoration:none;font-weight:700;font-size:1.08rem;padding:17px;border-radius:var(--radio);margin-top:22px;box-shadow:var(--sombra)}
+  .cta{display:block;background:linear-gradient(135deg,#2e7d32,#388e3c);color:var(--verde-texto);text-decoration:none;font-weight:700;font-size:1.08rem;padding:17px;border-radius:var(--radio);margin-top:22px;box-shadow:var(--sombra)}
   .cta small{display:block;font-weight:400;font-size:.88rem;opacity:.9;margin-top:3px}
   .cta.secundario{background:var(--tarjeta);color:var(--verde);border:2px solid var(--verde2)}
   section{margin-top:34px}
@@ -26,7 +26,7 @@
   li::before{content:"✓";position:absolute;left:4px;color:var(--verde2);font-weight:800}
   .pasos{counter-reset:paso}
   .paso{display:flex;gap:14px;background:var(--tarjeta);border-radius:var(--radio);box-shadow:var(--sombra);padding:18px;margin-bottom:12px}
-  .paso .num{counter-increment:paso;flex:0 0 38px;height:38px;border-radius:50%;background:linear-gradient(135deg,#6bbe45,#8fd14f);color:var(--verde-texto);font-weight:800;display:flex;align-items:center;justify-content:center}
+  .paso .num{counter-increment:paso;flex:0 0 38px;height:38px;border-radius:50%;background:linear-gradient(135deg,#2e7d32,#388e3c);color:var(--verde-texto);font-weight:800;display:flex;align-items:center;justify-content:center}
   .paso .num::before{content:counter(paso)}
   .estrellas{color:#e8a812;letter-spacing:2px}
   .testimonio p{margin:8px 0}
@@ -35,25 +35,25 @@
   summary{font-weight:700;cursor:pointer}
   details p{margin-top:10px;color:var(--suave)}
   form label{display:block;font-weight:600;margin:16px 0 6px}
-  form input[type=text],form input[type=tel],form input[type=email],form select,form textarea{width:100%;padding:15px;border:2px solid #cfe3bd;border-radius:14px;font-size:1rem;background:#fff;color:var(--texto)}
+  form input[type=text],form input[type=tel],form input[type=email],form select,form textarea{width:100%;padding:15px;border:2px solid #a9cfa0;border-radius:14px;font-size:1rem;background:#fff;color:var(--texto)}
   form input:focus{outline:none;border-color:var(--verde2)}
   .consent{display:flex;gap:10px;align-items:flex-start;margin-top:16px;font-size:.92rem;color:var(--suave)}
   .consent input{margin-top:4px;width:20px;height:20px;flex:0 0 auto}
-  button.enviar{width:100%;border:0;cursor:pointer;background:linear-gradient(135deg,#6bbe45,#8fd14f);color:var(--verde-texto);font-weight:700;font-size:1.08rem;padding:17px;border-radius:var(--radio);margin-top:20px}
+  button.enviar{width:100%;border:0;cursor:pointer;background:linear-gradient(135deg,#2e7d32,#388e3c);color:var(--verde-texto);font-weight:700;font-size:1.08rem;padding:17px;border-radius:var(--radio);margin-top:20px}
   .micro{color:var(--suave);font-size:.88rem;text-align:center;margin-top:12px}
   .productos{text-align:center;color:var(--suave)}
   .productos a{color:var(--verde);font-weight:700}
   footer{margin-top:38px;text-align:center;color:var(--suave);font-size:.82rem;line-height:1.7}
   footer a{color:var(--verde)}
-  .barra{position:fixed;left:0;right:0;bottom:0;background:rgba(255,255,255,.96);padding:10px 16px calc(10px + env(safe-area-inset-bottom));box-shadow:0 -6px 24px rgba(63,155,53,.18)}
-  .barra a{display:block;max-width:608px;margin:0 auto;background:linear-gradient(135deg,#6bbe45,#8fd14f);color:var(--verde-texto);text-align:center;text-decoration:none;font-weight:700;padding:15px;border-radius:14px}
+  .barra{position:fixed;left:0;right:0;bottom:0;background:rgba(255,255,255,.96);padding:10px 16px calc(10px + env(safe-area-inset-bottom));box-shadow:0 -6px 24px rgba(46,125,50,.18)}
+  .barra a{display:block;max-width:608px;margin:0 auto;background:linear-gradient(135deg,#2e7d32,#388e3c);color:var(--verde-texto);text-align:center;text-decoration:none;font-weight:700;padding:15px;border-radius:14px}
   @media (prefers-color-scheme:dark){
     :root{--fondo:#121a12;--tarjeta:#1e2a1e;--texto:#eef3ef;--suave:#a7b5ab}
     form input[type=text],form input[type=tel],form input[type=email],form select,form textarea{background:#162016;border-color:#3a5232}
     .barra{background:rgba(22,32,22,.96)}
-    .cta.secundario{color:#9be15d}
-    .distintivo{background:#24381f;color:#b7e48a}
-    .productos a,footer a{color:#9be15d}
+    .cta.secundario{color:#81c784}
+    .distintivo{background:#24381f;color:#a5d6a7}
+    .productos a,footer a{color:#81c784}
   }
 </style>
 </head>
