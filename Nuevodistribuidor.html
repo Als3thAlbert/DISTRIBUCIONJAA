@@ -18,6 +18,18 @@
   .cta{display:block;background:linear-gradient(135deg,#2e7d32,#388e3c);color:var(--verde-texto);text-decoration:none;font-weight:700;font-size:1.08rem;padding:17px;border-radius:var(--radio);margin-top:22px;box-shadow:var(--sombra)}
   .cta small{display:block;font-weight:400;font-size:.88rem;opacity:.9;margin-top:3px}
   .cta.secundario{background:var(--tarjeta);color:var(--verde);border:2px solid var(--verde2)}
+  .registro-ayuda{background:var(--tarjeta);border:2px solid #a9cfa0;border-radius:var(--radio);box-shadow:var(--sombra);padding:18px;margin-top:12px;text-align:left}
+  .registro-ayuda h2{font-size:1.12rem;margin:0 0 6px}
+  .registro-ayuda>p{color:var(--suave);font-size:.95rem;margin-bottom:12px}
+  .registro-ayuda ol{list-style:none;counter-reset:registro}
+  .registro-ayuda li{counter-increment:registro;padding:9px 0 9px 38px;border-top:1px solid #dcebd6}
+  .registro-ayuda li::before{content:counter(registro);left:0;top:8px;width:27px;height:27px;border-radius:50%;background:var(--verde);color:#fff;display:flex;align-items:center;justify-content:center;font-size:.88rem}
+  .dato-copiar{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:7px}
+  .dato-copiar code{background:#eef7e6;color:#173d1d;border:1px solid #a9cfa0;border-radius:9px;padding:7px 10px;font:700 1rem ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.03em;overflow-wrap:anywhere}
+  .copiar{border:2px solid var(--verde2);background:var(--tarjeta);color:var(--verde);border-radius:999px;padding:7px 13px;font:700 .9rem system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;cursor:pointer}
+  .copiar:focus-visible{outline:3px solid #81c784;outline-offset:2px}
+  .registro-nota{font-size:.9rem;color:var(--suave);margin-top:12px}
+  .registro-nota strong{color:var(--texto)}
   section{margin-top:34px}
   h2{font-size:1.4rem;margin-bottom:14px}
   .tarjeta{background:var(--tarjeta);border-radius:var(--radio);box-shadow:var(--sombra);padding:20px;margin-bottom:12px}
@@ -54,6 +66,10 @@
     .cta.secundario{color:#81c784}
     .distintivo{background:#24381f;color:#a5d6a7}
     .productos a,footer a{color:#81c784}
+    .registro-ayuda{border-color:#3a5232}
+    .registro-ayuda li{border-top-color:#334a30}
+    .dato-copiar code{background:#162016;color:#dcedc8;border-color:#3a5232}
+    .copiar{color:#a5d6a7}
   }
 </style>
 </head>
@@ -64,8 +80,24 @@
     <div><span class="distintivo">Distribuidora Independiente Herbalife</span></div>
     <h1>¿Te gustaría trabajar desde casa a tu ritmo?</h1>
     <p class="sub">Soy Jennifer. Busco personas que quieran empezar conmigo, sin experiencia previa y con acompañamiento paso a paso desde el primer día.</p>
-    <a class="cta" href="https://accounts.myherbalife.com/Account/Create?appId=1&amp;qrFlow=1&amp;locale=es-ES&amp;SponsorId=LsxT3b0opkPvPziouewN/A==&amp;cmp=m_es_es_wbs_dssignup_btn_nap_copylink_20250305" data-goatcounter-click="distribuidora-registro-herbalife" data-goatcounter-title="Empezar mi registro con Jennifer">Empezar mi registro con Jennifer
+    <a class="cta" href="https://accounts.myherbalife.com/Account/Create?appId=1&amp;qrFlow=1&amp;locale=es-ES&amp;SponsorId=LsxT3b0opkPvPziouewN/A==&amp;cmp=m_es_es_wbs_dssignup_btn_nap_copylink_20250305" target="_blank" rel="noopener" data-goatcounter-click="distribuidora-registro-herbalife" data-goatcounter-title="Empezar mi registro con Jennifer">Empezar mi registro con Jennifer
       <small>Registro oficial Herbalife bajo Jennifer, paso a paso</small></a>
+    <div class="registro-ayuda" aria-labelledby="registro-ayuda-titulo">
+      <h2 id="registro-ayuda-titulo">Para registrarte sin quedarte pillada/o</h2>
+      <p>Deja esta página abierta: el registro se abre en otra pestaña y puedes volver aquí a copiar los datos.</p>
+      <ol>
+        <li><strong>Elige tu país de residencia</strong> arriba a la derecha.</li>
+        <li><strong>Crea tu cuenta:</strong> escribe tu correo, crea tu PIN de acceso y pulsa «Crear cuenta».</li>
+        <li><strong>Datos de tu patrocinadora, Jennifer:</strong>
+          <span class="dato-copiar"><span>ID del patrocinador:</span> <code>14Y0480232</code> <button class="copiar" type="button" data-copiar="14Y0480232">Copiar ID</button></span>
+          <span class="dato-copiar"><span>Primeras 3 letras del apellido:</span> <code>AND</code> <button class="copiar" type="button" data-copiar="AND">Copiar AND</button></span>
+        </li>
+        <li>Si te pregunta si adquiriste un Paquete Internacional de Negocio (IBP) de tu patrocinador, elige <strong>NO</strong>.</li>
+        <li>Pulsa <strong>«Siguiente»</strong>, completa tus datos y finaliza el registro.</li>
+      </ol>
+      <p class="registro-nota"><strong>Importante:</strong> con ese ID quedas registrada/o bajo Jennifer. Si te atascas en cualquier pantalla, vuelve aquí y pregúntame por WhatsApp o con el formulario.</p>
+      <p class="micro" id="copiado-aviso" aria-live="polite"></p>
+    </div>
     <a class="cta secundario" href="#formulario">Quiero información sin compromiso
       <small>Te lo explico yo personalmente, sin presión</small></a>
     <a class="cta secundario" href="https://wa.me/34661135669?text=Hola%20Jennifer%2C%20quiero%20informaci%C3%B3n%20sobre%20la%20actividad%20independiente">💬 Preguntarme por WhatsApp</a>
@@ -197,6 +229,40 @@ if (ANALITICA_GOATCOUNTER) {
   document.body.appendChild(s);
 }
 document.getElementById("anio").textContent = new Date().getFullYear();
+/* Copia rápida del ID y de AND para que nadie se quede bloqueado
+   al registrarse. Si el navegador no permite copiar, el dato sigue
+   visible para escribirlo a mano. */
+document.querySelectorAll("[data-copiar]").forEach(function(boton){
+  boton.addEventListener("click", function(){
+    var valor = boton.dataset.copiar;
+    var aviso = document.getElementById("copiado-aviso");
+    function hecho(){
+      boton.textContent = "✓ Copiado";
+      aviso.textContent = valor + " copiado. Pégalo en la pantalla de registro de Herbalife.";
+      setTimeout(function(){
+        boton.textContent = valor === "AND" ? "Copiar AND" : "Copiar ID";
+      }, 2500);
+    }
+    function manual(){
+      aviso.textContent = "No se pudo copiar automáticamente: escribe " + valor + " tal cual.";
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(valor).then(hecho).catch(manual);
+    } else {
+      var campo = document.createElement("textarea");
+      campo.value = valor;
+      campo.setAttribute("readonly", "");
+      campo.style.position = "fixed";
+      campo.style.opacity = "0";
+      document.body.appendChild(campo);
+      campo.select();
+      try {
+        if (document.execCommand("copy")) { hecho(); } else { manual(); }
+      } catch (e) { manual(); }
+      document.body.removeChild(campo);
+    }
+  });
+});
 /* Formulario conectado a la hoja de Google de Albert mediante
    su Apps Script, tal como estaba en la página antigua:
    guarda nombre, teléfono, email, situación, interés y mensaje.
